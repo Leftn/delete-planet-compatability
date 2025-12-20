@@ -46,6 +46,11 @@ Date: 7.12.2024
 ---------------------------------------------------------------------------------------------------
 Version: 0.0.9
 Date: ?.12.2024
-  Changes:
-    - Added delete-aquilo support
+  Bugfix:
+    - Fixed copper ore not available on space platform
+---------------------------------------------------------------------------------------------------
+Version: 0.0.10
+Date: 20.12.2025
+  Bugfix:
+    - Changed check_mod detection method to be compatable with another mod (Courtesy of Version: V0idhead
 ---------------------------------------------------------------------------------------------------
