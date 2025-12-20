@@ -19,6 +19,6 @@ function delete_space_connection(name)
 end
 
 function check_mod(name)
-	return data.raw.technology["planet-discovery-"..name].hidden
+	return data.raw.planet[name].hidden
 end
 
