@@ -54,3 +54,7 @@ Date: 20.12.2025
   Bugfix:
     - Changed check_mod detection method to be compatable with another mod (Courtesy of Version: V0idhead
 ---------------------------------------------------------------------------------------------------
+Version: 0.0.11
+Date: 02.07.2026
+  Bugfix:
+    - Update to Factorio 2.1
