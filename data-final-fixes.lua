@@ -274,7 +274,7 @@ if check_mod("gleba") and check_mod("fulgora") and not check_mod("vulcanus") and
 			{type = "item", name = "stone", amount = 5},
 			{type = "item", name = "calcite", amount = 20}
 		}
-		data.raw.recipe["bioflux"].category = "crafting"
+		data.raw.recipe["bioflux"].categories = {"crafting"}
 		data.raw.recipe["bioflux"].results = {{type="item", name="bioflux", amount=1}}
 	end
 	
@@ -384,7 +384,7 @@ if check_mod("gleba") and not check_mod("fulgora") and check_mod("vulcanus") and
 			{type = "item", name = "stone", amount = 5},
 			{type = "fluid", name = "holmium-solution", amount = 20}
 		}
-		data.raw.recipe["bioflux"].category = "crafting-with-fluid"
+		data.raw.recipe["bioflux"].categories = {"crafting-with-fluid"}
 		data.raw.recipe["bioflux"].results = {{type="item", name="bioflux", amount=1}}
 	end
 
